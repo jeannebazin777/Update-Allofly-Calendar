@@ -5,6 +5,14 @@ X-PUBLISHED-TTL:PT240M
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
+DESCRIPTION:Prix: 300€\nCompagnie: Nouvelair (BJ508)\nLien: https://allofly.com/vols/dernieres-minutes/
+DTEND:20270103T170000Z
+LOCATION:Aéroport Djerba-Zarzis (DJE)
+DTSTART:20270103T140000Z
+SUMMARY:✈️ Nouvelair : DJE > Paris (300€)
+UID:BJ508-03/01/2027-15H00@allofly
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Prix: 125€\nCompagnie: Transavia (Vol)\nLien: https://allofly.com/vols/dernieres-minutes/
 DTEND:20261203T090500Z
 LOCATION:Aéroport Paris-Orly (ORY)
